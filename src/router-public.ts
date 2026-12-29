@@ -51,7 +51,7 @@ export interface WebBootstrapResponse {
 }
 
 function isWebsiteIconProxyEnabled(env: Env): boolean {
-  return true;
+  return false; // patched: do not leak vault domains to favicon services
 }
 
 function isSameOriginWriteRequest(request: Request): boolean {
